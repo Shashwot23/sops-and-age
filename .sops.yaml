@@ -1,0 +1,4 @@
+creation_rules:
+  - path_regex: config\.enc\.yaml$
+    age: age1eqqyzrw7qkhd0epz36g2hrrrnvut9k7h430n4gqxsdsw0nrygv7q2awta0
+    encrypted_regex: '^(password|secret_key)$'

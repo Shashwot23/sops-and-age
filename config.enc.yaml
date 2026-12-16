@@ -1,0 +1,23 @@
+database:
+    host: db.internal
+    port: 5432
+    username: akashwani_dev
+    password: ENC[AES256_GCM,data:uQf+GtovGIlpq3FP3R1Ow6gLVx13,iv:vkVBX/A4RYKPY9b2FwDADYdH5grkKtzDcEVISc+ArA4=,tag:XZaA/bcMqCPEFa+b9y0y+g==,type:str]
+application:
+    environment: development
+    secret_key: ENC[AES256_GCM,data:FSiPRSRRIM//ea88jii6puB7q8Nk,iv:OwLg2hXWcCJkZraDuhVcO3xRuxqcChseCkIx+OAuZrU=,tag:zcwm7Sn+UhlmbVxRSNVmYg==,type:str]
+sops:
+    age:
+        - enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSAvR1d3TjVQVW13OVNHYUtB
+            dUYwMmtKbUxqNDdHYTEwa1dHbWFRSjN2MUNjCnppWVRCMzU0WmlUWFRrNVEzNy9k
+            clpWdmtpVy9ZaFVYM2tGVUNWakJDK28KLS0tIDdUaXhuay9hNFZ0dVk2aGt1Z3ZC
+            YWp3NHplUmZQQlBLdDc0Z01HUEhzRkUKo92vx+g9AECQ8SttGAfUKNm9FQmgGGz2
+            d1ZyK0M0i4AotuaZHhf2+bBm0rkUnSO/kLggQ1exciTTi77+X1pWyw==
+            -----END AGE ENCRYPTED FILE-----
+          recipient: age1eqqyzrw7qkhd0epz36g2hrrrnvut9k7h430n4gqxsdsw0nrygv7q2awta0
+    encrypted_regex: ^(password|secret_key)$
+    lastmodified: "2026-12-16T17:37:31Z"
+    mac: ENC[AES256_GCM,data:sZpJncQs26TkPW71EZ5N6tnXeVD7MHiFVMtqgi/NeMCczLedRUm3t3zntKj4zS1oVV5FhA8paKtPl81mxyR5Fn2V0GsZrx1L9s0DJiVENK4fzVqrJsp2JL5lnLCv15dSfleP2KO3XvRzV7vd5Gs2hcP9WN0o3W63bPKgRfErn4g=,iv:QCwzYoHnAboDgtTP5yWUgmqBKwoMQdGBGD+8BW2q+Es=,tag:oAse0hE7yuqE40O/U9Oiig==,type:str]
+    version: 3.13.3

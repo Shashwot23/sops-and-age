@@ -1,0 +1,6 @@
+# Plaintext secrets
+secrets.yaml
+config.yaml
+
+# Age private keys
+age-key.txt
